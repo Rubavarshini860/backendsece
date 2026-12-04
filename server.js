@@ -25,7 +25,7 @@ app.use('/',productrouter)
 app.use('/api',userrouter)
 app.use(globalerrors)
 app.get('/health',(req,res)=>{
-res.json({msg:"server is active 🟢"})
+res.json({msg:"server is active "})
 })
 
 app.listen(port,()=>{
